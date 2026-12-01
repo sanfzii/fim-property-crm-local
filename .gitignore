@@ -1,0 +1,59 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Private/local data and tool artifacts
+/.data/
+/.aistudio/
+/storage/
+/secrets/
+
+# Next.js Build Output
+/.next/
+/out/
+/build
+
+# Testing & Coverage
+/coverage
+/.pagespeed/
+
+# Environment Variables (KRITIS: Jangan pernah commit file .env aktual!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+
+# Izinkan template .env.example masuk ke Git
+!.env.example
+
+# Vercel
+.vercel
+
+# TypeScript & Logs
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Supabase Local CLI Temp Files
+supabase/.branches
+supabase/.temp
+
+# Superpowers execution ledgers and task artifacts
+/.superpowers/
+
+# Local git worktrees
+/.worktrees/
+
+# OS & Editor Files
+.DS_Store
+*.pem
+*.key
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
